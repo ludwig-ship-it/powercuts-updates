@@ -7,6 +7,26 @@
         <language>en</language>
         <!-- Add one <item> per release, newest first. Template in SETUP.md. -->
         <item>
+            <title>PowerCut Beta 1.1b1 (119)</title>
+            <pubDate>Wed, 02 Dec 2026 23:24:18 +0000</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>119</sparkle:version>
+            <sparkle:shortVersionString>1.1b1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+                <ul>
+                    <li>Document view: a click or a drag on the page now gives it the keyboard, so Backspace strikes the clicked word or the selection there.</li>
+                    <li>Edit Document: when you turn it on, a line beside the button says what it does: double-click a word to correct it, Backspace strikes the clicked word or the selection, drag a selection to move it.</li>
+                    <li>Something off? Help &gt; Go Back to the Previous Beta, or rafaelludwig.com/apps/beta/</li>
+                </ul>
+            ]]></description>
+            <enclosure
+                url="https://github.com/ludwig-ship-it/powercuts-updates/releases/download/v1.1b1-119/PowerCutBeta.dmg"
+                sparkle:edSignature="YzT3aP6TGsK63ZMlj9wfHevD8aoqUWl18DlV1bdiJ5ce+D1dqIXJ9uojZF5KYcm2x2E3eTg80Gl0+ge8NH3dDQ=="
+                length="17874481"
+                type="application/octet-stream" />
+        </item>
+        <item>
             <title>PowerCut Beta 1.1b1 (118)</title>
             <pubDate>Wed, 02 Dec 2026 21:43:18 +0000</pubDate>
             <sparkle:channel>beta</sparkle:channel>
