@@ -7,6 +7,27 @@
         <language>en</language>
         <!-- Add one <item> per release, newest first. Template in SETUP.md. -->
         <item>
+            <title>PowerCut Beta 1.1b1 (118)</title>
+            <pubDate>Wed, 02 Dec 2026 21:43:18 +0000</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>118</sparkle:version>
+            <sparkle:shortVersionString>1.1b1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+                <ul>
+                    <li>A cursor between words: in the Edit page a click on a word selects it, as before. A click between two words, or anywhere there is no word, puts a cursor at the nearest word edge.</li>
+                    <li>Backspace at a cursor: at the start of a paragraph it joins the paragraph to the one above. Anywhere else the word before the cursor is struck. Forward Delete strikes the word after it. Return splits the paragraph at the cursor, and paste lands there.</li>
+                    <li>Review speed 1.25×: 1×, 1.25×, 1.5×, 2× under the viewer, in the timeline's speed menu and on the L key.</li>
+                    <li>Something off? Help &gt; Go Back to the Previous Beta, or rafaelludwig.com/apps/beta/</li>
+                </ul>
+            ]]></description>
+            <enclosure
+                url="https://github.com/ludwig-ship-it/powercuts-updates/releases/download/v1.1b1-118/PowerCutBeta.dmg"
+                sparkle:edSignature="lTlstp5xOerWVIDhwGUALYgKe/Db94lNj3q/Q2sp7l0RhWKWnnmThl1dkF+nluO0+vHwyjrl1Kx+7PtTuMNUAQ=="
+                length="17870672"
+                type="application/octet-stream" />
+        </item>
+        <item>
             <title>PowerCut Beta 1.1b1 (117)</title>
             <pubDate>Tue, 24 Nov 2026 00:27:23 +0000</pubDate>
             <sparkle:channel>beta</sparkle:channel>
