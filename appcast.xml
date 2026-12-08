@@ -7,6 +7,27 @@
         <language>en</language>
         <!-- Add one <item> per release, newest first. Template in SETUP.md. -->
         <item>
+            <title>PowerCut Beta 1.1b1 (120)</title>
+            <pubDate>Tue, 08 Dec 2026 01:47:18 +0000</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>120</sparkle:version>
+            <sparkle:shortVersionString>1.1b1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+                <ul>
+                    <li>Document view: clicks land again after the page has changed (a strike, a correction). Before, a paragraph could stop taking clicks until you scrolled.</li>
+                    <li>Document view: a click between two words, or anywhere there is no word, puts a cursor at the nearest word edge. Backspace strikes the word before it, Forward Delete the word after. The cursor line now stands at the word's edge, not in the middle of the word.</li>
+                    <li>Edit page, speaker labels: a click on the label selects the speaker. A click in front of the label, or between the label and the word, puts the cursor at the start of the paragraph, so Backspace joins it to the one above.</li>
+                    <li>Something off? Help &gt; Go Back to the Previous Beta, or rafaelludwig.com/apps/beta/</li>
+                </ul>
+            ]]></description>
+            <enclosure
+                url="https://github.com/ludwig-ship-it/powercuts-updates/releases/download/v1.1b1-120/PowerCutBeta.dmg"
+                sparkle:edSignature="2rc4XI4mCm2X2JNcaqG5ljbWXEdelxPcisg6ozdc0lvrrMoFvih9daKHoxBZuCrb3Ucdr/qzB4wpAYfnTtf7AQ=="
+                length="17894201"
+                type="application/octet-stream" />
+        </item>
+        <item>
             <title>PowerCut Beta 1.1b1 (119)</title>
             <pubDate>Wed, 02 Dec 2026 23:24:18 +0000</pubDate>
             <sparkle:channel>beta</sparkle:channel>
