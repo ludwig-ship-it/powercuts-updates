@@ -27,6 +27,28 @@
                 length="17894201"
                 type="application/octet-stream" />
         </item>
+        <!-- 1.0.36 is build 120, the same build as Beta 120 above: on a build tie the beta item stays on top. -->
+        <item>
+            <title>PowerCut 1.0.36</title>
+            <pubDate>Thu, 10 Dec 2026 21:31:42 +0000</pubDate>
+            <sparkle:version>120</sparkle:version>
+            <sparkle:shortVersionString>1.0.36</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+                <ul>
+                    <li>A cursor between words (Edit page): a click on a word selects it, as before. A click between two words, or anywhere there is no word, puts a cursor at the nearest word edge. Backspace at the start of a paragraph joins it to the one above; anywhere else it strikes the word before the cursor. Forward Delete strikes the word after it. Return splits the paragraph at the cursor, and paste lands there.</li>
+                    <li>Speaker labels: a click on the label selects the speaker. A click in front of the label, or between the label and the word, puts the cursor at the start of the paragraph, so Backspace joins it to the one above.</li>
+                    <li>Document view: clicks land again after the page has changed, Backspace works after a click on the page, and the same cursor between words is there: Backspace strikes the word before it, Forward Delete the word after.</li>
+                    <li>Edit Document: when you turn it on, a line beside the button says what it does.</li>
+                    <li>Review speed 1.25×: 1×, 1.25×, 1.5×, 2× under the viewer, in the timeline's speed menu and on the L key.</li>
+                </ul>
+            ]]></description>
+            <enclosure
+                url="https://github.com/ludwig-ship-it/powercuts-updates/releases/download/v1.0.36/PowerCut.dmg"
+                sparkle:edSignature="5yGLiZEKP0rmEa1iX2Luk2jkV7Sby+TEvEgVm7pttORRhTAin+/VcorDIHPj7t0lOpK5SWOCxiPnD9hXiSsQCw=="
+                length="17885008"
+                type="application/octet-stream" />
+        </item>
         <item>
             <title>PowerCut Beta 1.1b1 (119)</title>
             <pubDate>Wed, 02 Dec 2026 23:24:18 +0000</pubDate>
