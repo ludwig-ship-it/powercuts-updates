@@ -7,6 +7,30 @@
         <language>en</language>
         <!-- Add one <item> per release, newest first. Template in SETUP.md. -->
         <item>
+            <title>PowerCut Beta 1.1b1 (122)</title>
+            <pubDate>Fri, 18 Dec 2026 13:55:04 +0000</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>122</sparkle:version>
+            <sparkle:shortVersionString>1.1b1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+                <ul>
+                    <li>Transcript export: Favorites come out underlined in the Word transcript, in all three documents.</li>
+                    <li>Pasted copies keep their own identity: a pasted copy keeps its own strikes, and Copy, Cut, Paste, Move, Split, the cursor and the Document view act in the copy you aimed at. A pasted sentence is no longer taken for a second take or a stutter.</li>
+                    <li>Auto Edit Pass: the whole pass is one undo step. Undo brings back the edit from before it, also after Start Fresh.</li>
+                    <li>Projects keep their own cut settings, and Versions bring theirs back. A project saved by a newer PowerCut is refused and left untouched.</li>
+                    <li>Captions follow the editor set in the export bar, so in a cut that mixes frame rates they no longer drift in Premiere or OTIO.</li>
+                    <li>Takes and clean ups: a read with "not" is no longer a duplicate of one without it. Spoken directions are struck only when the sentence is a direction. Takes you picked or struck by hand stay as you left them after a pass.</li>
+                    <li>Something off? Help &gt; Go Back to the Previous Beta, or rafaelludwig.com/apps/beta/</li>
+                </ul>
+            ]]></description>
+            <enclosure
+                url="https://github.com/ludwig-ship-it/powercuts-updates/releases/download/v1.1b1-122/PowerCutBeta.dmg"
+                sparkle:edSignature="GmvpJJncR6W16SVjpLlU/hnwnxbGKAUP84JOAnc3U1K4JnWJ3Mz06qleCNdPLgkPiX0NgkHfWcc/qeamHXRIAg=="
+                length="18002631"
+                type="application/octet-stream" />
+        </item>
+        <item>
             <title>PowerCut Beta 1.1b1 (121)</title>
             <pubDate>Sat, 12 Dec 2026 19:14:55 +0000</pubDate>
             <sparkle:channel>beta</sparkle:channel>
