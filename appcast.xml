@@ -30,6 +30,34 @@
                 length="18002631"
                 type="application/octet-stream" />
         </item>
+        <!-- 1.0.37 is build 122, the same build as Beta 122 above: on a build tie the beta item stays on top. -->
+        <item>
+            <title>PowerCut 1.0.37</title>
+            <pubDate>Thu, 24 Dec 2026 17:26:48 +0000</pubDate>
+            <sparkle:version>122</sparkle:version>
+            <sparkle:shortVersionString>1.0.37</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+                <ul>
+                    <li>Transcript export: Favorites come out underlined in the Word transcript, in all three documents. A struck Favorite is struck and underlined.</li>
+                    <li>Pasted copies keep their own identity: a pasted copy keeps its own strikes, and Copy, Cut, Paste, Move, Split, the cursor and the Document view act in the copy you aimed at. A pasted sentence is no longer taken for a second take or a stutter.</li>
+                    <li>Auto Edit Pass: the whole pass is one undo step. Undo brings back the edit from before it, also after Start Fresh.</li>
+                    <li>Projects keep their own cut settings. Opening a project uses its settings and leaves your Mac's defaults alone. Restoring a Version brings its settings back. A project saved by a newer PowerCut is refused with a message and left untouched.</li>
+                    <li>Projects: opening the project that is already open no longer rolls back the last edit. Changing a clip's language transcribes it again. A relink to a file another clip uses is refused. Changing the autosave folder no longer replaces a project of the same name there.</li>
+                    <li>Captions: SRT and WebVTT follow the editor set in the export bar, so in a cut that mixes frame rates they no longer drift in Premiere or OTIO.</li>
+                    <li>Document view: paste after a click between two words lands at that cursor. With Edit Document off the page is read-only: Delete, Strike, Restore, Cut and Paste do nothing there, Copy and play still work.</li>
+                    <li>Timeline: one selection at a time, so Delete takes what you see selected (an old range used to win over the clip you just clicked). A click right of the last clip deselects. C no longer blades in Full Footage.</li>
+                    <li>Clean ups: a single word is struck as a stutter only when the next word is the same word ("proper property" stays). Restore Paragraph and Restore Clip stay restored after the next pass. Remove Fillers switched on later strikes the fillers written in the transcript, and the filler count includes them.</li>
+                    <li>Takes: a read with "not" is no longer a duplicate of one without it, and full reads that differ in a "not" go to Review. Spoken directions are struck only when the sentence is a direction. Takes you picked or struck by hand stay as you left them after a pass.</li>
+                    <li>Context: Review "Restore line" restores only what the context pass struck and stays restored. When the on-device model does not answer, nothing changes and the panel says so.</li>
+                </ul>
+            ]]></description>
+            <enclosure
+                url="https://github.com/ludwig-ship-it/powercuts-updates/releases/download/v1.0.37/PowerCut.dmg"
+                sparkle:edSignature="oYE4OFhrEjFDIajYeh+k0w92exOiSt6vFmI0ag4ng2hFjKydKo8eFZ54pQ/fkRrLa2ezt/yz3vCp+x9oPsKpBw=="
+                length="18005710"
+                type="application/octet-stream" />
+        </item>
         <item>
             <title>PowerCut Beta 1.1b1 (121)</title>
             <pubDate>Sat, 12 Dec 2026 19:14:55 +0000</pubDate>
